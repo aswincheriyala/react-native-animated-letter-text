@@ -1,11 +1,15 @@
 {
   "name": "react-native-animated-letter-text",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Animate Text effortlessly in your React Native applications.",
   "main": "index.tsx",
-  "scripts": {
-    "test": "npm run test"
-  },
+  "files": [
+    "index.tsx",
+    ".babelrc",
+    "README.md",
+    "package.json"
+  ],
+  "scripts": {},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/aswincheriyala/react-native-animated-letter-text.git"
@@ -30,6 +34,10 @@
     "url": "https://github.com/aswincheriyala/react-native-animated-letter-text/issues"
   },
   "homepage": "https://github.com/aswincheriyala/react-native-animated-letter-text#readme",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-native": ">=0.61.0"
+  },
   "devDependencies": {
     "metro-react-native-babel-preset": "^0.59.0"
   }
