@@ -29,9 +29,19 @@ yarn add react-native-animated-letter-text
 
 ---
 
-## Quick Start
+## Showcase Demo
 
-<img src="https://firebasestorage.googleapis.com/v0/b/aswinc-90380.appspot.com/o/images%2Fanimated-text%2Fanimated-text-1.gif?alt=media" width="300" height="300" alt="Basic counter animation demo" />
+Interactive showcase built with [`example/TestScreen.tsx`](example/TestScreen.tsx) demonstrating staggered roll, `rotateX` flip, synchronized delay, horizontal/vertical layouts, fade-only transitions, and emoji support:
+
+<video src="assets/animated-text.webm" controls muted playsinline width="320">
+  <a href="assets/animated-text.webm">Watch showcase demo (animated-text.webm)</a>
+</video>
+
+[Download / Watch Showcase Video (`assets/animated-text.webm`)](assets/animated-text.webm)
+
+---
+
+## Quick Start
 
 ```tsx
 import React, { useState } from 'react';
@@ -100,8 +110,6 @@ const styles = StyleSheet.create({
 ---
 
 ## Advanced Usage
-
-<img src="https://firebasestorage.googleapis.com/v0/b/aswinc-90380.appspot.com/o/images%2Fanimated-text%2Fanimated-text-2.gif?alt=media" width="300" height="400" alt="Advanced animation modes demo" />
 
 ```tsx
 import React, { useState } from 'react';
