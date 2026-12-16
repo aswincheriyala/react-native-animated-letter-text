@@ -1,6 +1,6 @@
 {
   "name": "react-native-animated-letter-text",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Animate Text effortlessly in your React Native applications.",
   "main": "index.tsx",
   "files": [
