@@ -33,11 +33,7 @@ yarn add react-native-animated-letter-text
 
 Interactive showcase built with [`example/TestScreen.tsx`](example/TestScreen.tsx) demonstrating staggered roll, `rotateX` flip, synchronized delay, horizontal/vertical layouts, fade-only transitions, and emoji support:
 
-<video src="assets/animated-text.webm" controls muted playsinline width="320">
-  <a href="assets/animated-text.webm">Watch showcase demo (animated-text.webm)</a>
-</video>
-
-[Download / Watch Showcase Video (`assets/animated-text.webm`)](assets/animated-text.webm)
+<img src="assets/animated-text.gif" width="320" alt="AnimatedLetterText showcase demo" />
 
 ---
 
